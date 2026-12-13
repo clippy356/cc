@@ -1,0 +1,12 @@
+sudo apt update
+sudo apt install hashcat 
+hashcat --help 
+echo -n "welcom" | md5sum | tr -d '-' > dvhashes.txt
+cat dvhashes.txt
+hashcat -m 0 -a 0 -o cracked_passwords.txt dvhashes.txt /usr/share/wordlists/rockyou.txt 
+cat cracked_passwords.txt
+part -2
+echo -n "hello" | sha256sum | tr –d „ –„ > hashes.txt 
+hashcat -m 1400 -a 3 -o cracked_passwords.txt hashes.txt ?a?a?a?a?a 
+part 3
+hashcat -m 0 -a 0 -r /usr/share/hashcat/rules/best64.rule -o cracked_passwords.txt dvhashes.txt /usr/share/wordlists/rockyou.txt
