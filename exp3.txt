@@ -1,0 +1,4 @@
+php
+<?php echo "Hello from your PHP file!"; ?>
+
+Click on the link or navigate to the file path displayed after upload (e.g.,http://metasploitable_IP/dvwa/hackable/uploads/test.php).
