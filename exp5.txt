@@ -1,4 +1,4 @@
 linux : ifconfig
 windows : ipconfig
 terminal : route -n 
-sudo sysctl -w w net.ipv4.ip_forward=1
+sudo sysctl -w net.ipv4.ip_forward=1
